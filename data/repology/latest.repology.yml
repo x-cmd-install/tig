@@ -1,5 +1,18 @@
-- repo: raspbian_stable
-  subrepo: main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: tig
+  binnames:
+    - tig
+  visiblename: tig
+  version: 2.5.1
+  origversion: 2.5.1-1
+  status: outdated
+  maintainers:
+    - tokkee@debian.org
+  categories:
+    - vcs
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: tig
   binnames:
     - tig
@@ -11,52 +24,52 @@
     - tokkee@debian.org
   categories:
     - vcs
-- repo: raspbian_testing
+- repo: raspbian_oldstable
   subrepo: main
   srcname: tig
   binnames:
     - tig
   visiblename: tig
-  version: 2.6.1
-  origversion: 2.6.1-1
-  status: newest
+  version: 2.5.5
+  origversion: 2.5.5-1
+  status: outdated
   maintainers:
-    - debian@rocketjump.eu
     - tokkee@debian.org
   categories:
     - vcs
-- repo: aur
-  srcname: tig-git
-  binname: tig-git
-  visiblename: tig-git
-  version: 2.5.5.r12.g06dd7a8b
-  origversion: 2.5.5.r12.g06dd7a8b-1
-  status: rolling
-  summary: Text-mode interface for Git - git checkout
-  maintainers:
-    - eworm@aur
-  licenses:
-    - GPL
-- repo: artix_testing
-  subrepo: galaxy-gremlins
+- repo: debian_11
+  subrepo: bullseye/main
   srcname: tig
-  binname: tig
+  binnames:
+    - tig
   visiblename: tig
-  version: 2.6.0
-  origversion: 2.6.0-1
+  version: 2.5.1
+  origversion: 2.5.1-1
   status: outdated
-  summary: Text-mode interface for Git.
-  licenses:
-    - GPL
-- repo: chimera
-  subrepo: user
+  maintainers:
+    - tokkee@debian.org
+  categories:
+    - vcs
+- repo: distri
   srcname: tig
   binname: tig
   visiblename: tig
-  version: 2.6.1
-  origversion: 2.6.1-r0
-  status: newest
+  version: 2.5.1
+  origversion: 2.5.1-7
+  status: outdated
+- repo: nix_stable_25_05
+  srcname: tig
+  visiblename: tig
+  version: 2.5.12
+  origversion: null
+  status: outdated
   summary: Text-mode interface for git
+  maintainers:
+    - bjorn.forsman@gmail.com
+    - domen@dev.si
+    - js@lastlog.de
+    - mail@glob.in
+    - maximilian@mbosch.me
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_3_18
@@ -202,6 +215,19 @@
     - omni+alpine@hack.org
   licenses:
     - GPL-2.0-or-later
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tig
+  binnames:
+    - tig
+  visiblename: tig
+  version: 2.5.8
+  origversion: 2.5.8-1
+  status: outdated
+  maintainers:
+    - tokkee@debian.org
+  categories:
+    - vcs
 - repo: alpine_3_23
   subrepo: main
   srcname: tig
@@ -360,6 +386,54 @@
   summary: Text-mode interface for Git.
   licenses:
     - GPL
+- repo: aur
+  srcname: tig-git
+  binname: tig-git
+  visiblename: tig-git
+  version: 2.5.5.r12.g06dd7a8b
+  origversion: 2.5.5.r12.g06dd7a8b-1
+  status: rolling
+  summary: Text-mode interface for Git - git checkout
+  maintainers:
+    - eworm@aur
+  licenses:
+    - GPL
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tig
+  binnames:
+    - tig
+  visiblename: tig
+  version: 2.6.1
+  origversion: 2.6.1-1
+  status: newest
+  maintainers:
+    - debian@rocketjump.eu
+    - tokkee@debian.org
+  categories:
+    - vcs
+- repo: artix_testing
+  subrepo: galaxy-gremlins
+  srcname: tig
+  binname: tig
+  visiblename: tig
+  version: 2.6.0
+  origversion: 2.6.0-1
+  status: outdated
+  summary: Text-mode interface for Git.
+  licenses:
+    - GPL
+- repo: chimera
+  subrepo: user
+  srcname: tig
+  binname: tig
+  visiblename: tig
+  version: 2.6.1
+  origversion: 2.6.1-r0
+  status: newest
+  summary: Text-mode interface for git
+  licenses:
+    - GPL-2.0-or-later
 - repo: chimera
   subrepo: user
   srcname: tig
@@ -436,19 +510,6 @@
     - GPL-3.0-or-later
   categories:
     - Utils
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: tig
-  binnames:
-    - tig
-  visiblename: tig
-  version: 2.5.1
-  origversion: 2.5.1-1
-  status: outdated
-  maintainers:
-    - tokkee@debian.org
-  categories:
-    - vcs
 - repo: debian_12
   subrepo: bookworm/main
   srcname: tig
@@ -543,13 +604,6 @@
     - tokkee@debian.org
   categories:
     - vcs
-- repo: distri
-  srcname: tig
-  binname: tig
-  visiblename: tig
-  version: 2.5.1
-  origversion: 2.5.1-7
-  status: outdated
 - repo: epel_7
   srcname: tig
   visiblename: tig
@@ -561,14 +615,6 @@
     - GPLv2+
   categories:
     - Unspecified
-- repo: gnuguix
-  srcname: tig
-  binname: tig
-  visiblename: tig
-  version: 2.6.1
-  origversion: null
-  status: newest
-  summary: Ncurses-based text user interface for Git
 - repo: epel_8
   srcname: tig
   visiblename: tig
@@ -635,22 +681,6 @@
   categories:
     - dev-util
 - repo: fedora_40
-  subrepo: release
-  srcname: tig
-  binnames:
-    - tig
-    - tig-debuginfo
-    - tig-debugsource
-  visiblename: tig
-  version: 2.5.8
-  origversion: 2.5.8-4.fc40
-  status: legacy
-  summary: Text-mode interface for the git revision control system
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: tig
   binnames:
@@ -661,6 +691,22 @@
   version: 2.5.12
   origversion: 2.5.12-1.fc40
   status: outdated
+  summary: Text-mode interface for the git revision control system
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: release
+  srcname: tig
+  binnames:
+    - tig
+    - tig-debuginfo
+    - tig-debugsource
+  visiblename: tig
+  version: 2.5.8
+  origversion: 2.5.8-4.fc40
+  status: legacy
   summary: Text-mode interface for the git revision control system
   licenses:
     - GPL-2.0-or-later
@@ -722,19 +768,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: liguros_develop
-  srcname: dev-vcs/tig
-  visiblename: dev-vcs/tig
-  version: 2.6.0
-  origversion: 2.6.0-r1
-  status: legacy
-  summary: text mode interface for git
-  maintainers:
-    - chutzpah@gentoo.org
-  licenses:
-    - GPL-2
-  categories:
-    - dev-vcs
 - repo: fedora_43
   subrepo: release
   srcname: tig
@@ -763,19 +796,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tig
-  binnames:
-    - tig
-  visiblename: tig
-  version: 2.5.8
-  origversion: 2.5.8-1
-  status: outdated
-  maintainers:
-    - tokkee@debian.org
-  categories:
-    - vcs
 - repo: fedora_44
   subrepo: release
   srcname: tig
@@ -804,6 +824,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: pkgsrc_2026_2
+  srcname: devel/tig
+  binname: tig
+  visiblename: devel/tig
+  version: 2.5.12
+  origversion: null
+  status: outdated
+  summary: Ncurses-based GIT repository tool
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: fedora_45
   subrepo: release
   srcname: tig
@@ -935,6 +967,14 @@
     - GPL-2
   categories:
     - dev-vcs
+- repo: gnuguix
+  srcname: tig
+  binname: tig
+  visiblename: tig
+  version: 2.6.1
+  origversion: null
+  status: newest
+  summary: Ncurses-based text user interface for Git
 - repo: gobolinux
   srcname: Tig
   visiblename: Tig
@@ -1057,6 +1097,33 @@
 - repo: liguros_develop
   srcname: dev-vcs/tig
   visiblename: dev-vcs/tig
+  version: 2.6.0
+  origversion: 2.6.0-r1
+  status: legacy
+  summary: text mode interface for git
+  maintainers:
+    - chutzpah@gentoo.org
+  licenses:
+    - GPL-2
+  categories:
+    - dev-vcs
+- repo: nix_stable_25_11
+  srcname: tig
+  visiblename: tig
+  version: 2.6.0
+  origversion: null
+  status: outdated
+  summary: Text-mode interface for git
+  maintainers:
+    - bjorn.forsman@gmail.com
+    - js@lastlog.de
+    - mail@glob.in
+    - maximilian@mbosch.me
+  licenses:
+    - GPL-2.0-or-later
+- repo: liguros_develop
+  srcname: dev-vcs/tig
+  visiblename: dev-vcs/tig
   version: 2.5.8
   origversion: null
   status: legacy
@@ -1080,19 +1147,6 @@
     - GPL-2
   categories:
     - dev-vcs
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tig
-  binnames:
-    - tig
-  visiblename: tig
-  version: 2.5.5
-  origversion: 2.5.5-1
-  status: outdated
-  maintainers:
-    - tokkee@debian.org
-  categories:
-    - vcs
 - repo: liguros_develop
   srcname: dev-vcs/tig
   visiblename: dev-vcs/tig
@@ -1263,35 +1317,12 @@
     - maximilian@mbosch.me
   licenses:
     - GPL-2.0-or-later
-- repo: nix_stable_25_05
+- repo: pld
   srcname: tig
   visiblename: tig
-  version: 2.5.12
-  origversion: null
-  status: outdated
-  summary: Text-mode interface for git
-  maintainers:
-    - bjorn.forsman@gmail.com
-    - domen@dev.si
-    - js@lastlog.de
-    - mail@glob.in
-    - maximilian@mbosch.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_11
-  srcname: tig
-  visiblename: tig
-  version: 2.6.0
-  origversion: null
-  status: outdated
-  summary: Text-mode interface for git
-  maintainers:
-    - bjorn.forsman@gmail.com
-    - js@lastlog.de
-    - mail@glob.in
-    - maximilian@mbosch.me
-  licenses:
-    - GPL-2.0-or-later
+  version: 2.6.1
+  origversion: 2.6.1-2
+  status: newest
 - repo: nix_stable_26_05
   srcname: tig
   visiblename: tig
@@ -1419,7 +1450,7 @@
     - tig-zsh-completion
   visiblename: tig
   version: 2.6.1
-  origversion: 2.6.1-1.3
+  origversion: 2.6.1-1.4
   status: newest
   summary: An ncurses-based text-mode interface for git
   licenses:
@@ -1440,7 +1471,7 @@
   categories:
     - vcs
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: tig
   binnames:
     - tig
@@ -1453,7 +1484,7 @@
   categories:
     - vcs
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: tig
   binnames:
     - tig
@@ -1474,18 +1505,6 @@
   summary: Text-mode interface for the git revision control system
   categories:
     - Development/Other
-- repo: pkgsrc_2026_2
-  srcname: devel/tig
-  binname: tig
-  visiblename: devel/tig
-  version: 2.5.12
-  origversion: null
-  status: outdated
-  summary: Ncurses-based GIT repository tool
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
 - repo: pkgsrc_2026_3
   srcname: devel/tig
   binname: tig
@@ -1510,25 +1529,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pld
-  srcname: tig
-  visiblename: tig
-  version: 2.6.1
-  origversion: 2.6.1-2
-  status: newest
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: tig
-  binnames:
-    - tig
-  visiblename: tig
-  version: 2.5.1
-  origversion: 2.5.1-1
-  status: outdated
-  maintainers:
-    - tokkee@debian.org
-  categories:
-    - vcs
 - repo: ravenports
   srcname: tig
   binname: tig
@@ -1655,11 +1655,11 @@
 - repo: spack
   srcname: tig
   visiblename: tig
-  version: 2.5.10
+  version: 2.6.1
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
-    - fallback-mnt-spack@repology
+    - robertexternbrink@spack
   licenses:
     - GPL-2.0-or-later
 - repo: stalix
