@@ -24,6 +24,16 @@ x install tig
 | CHeader | 2,501 | 1,346 | 674 | 43 |
 | Autoconf | 2,166 | 6 | 96 | 6 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **3.7 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/jonas/tig>
@@ -38,7 +48,7 @@ x install tig
 
 ## 流行度
 
-- **Star**: 13,397 · **Fork**: 686 · **开放 issue**: 927 · **贡献者**: 173
+- **Star**: 13,397 · **Fork**: 685 · **开放 issue**: 927 · **贡献者**: 173
 
 ## 累计统计
 
@@ -48,12 +58,12 @@ x install tig
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 5 | 1 | 1 | 6 |
-| last60d | 2026-10-25 | 0 | 5 | 6 | 1 | 3 | 9 |
-| 90d | 2026-09-25 | 0 | 8 | 9 | 1 | 4 | 13 |
-| last180d | 2026-06-27 | 0 | 14 | 12 | 4 | 12 | 25 |
-| 360d | 2025-12-29 | 1 | 15 | 15 | 13 | 22 | 46 |
-| last720d | 2025-01-03 | 4 | 19 | 20 | 30 | 33 | 88 |
+| 30d | 2026-11-25 | 0 | 2 | 5 | 1 | 1 | 6 |
+| last60d | 2026-10-26 | 0 | 3 | 6 | 1 | 3 | 9 |
+| 90d | 2026-09-26 | 0 | 8 | 9 | 1 | 4 | 13 |
+| last180d | 2026-06-28 | 0 | 14 | 12 | 4 | 12 | 25 |
+| 360d | 2025-12-30 | 1 | 15 | 15 | 13 | 22 | 46 |
+| last720d | 2025-01-04 | 4 | 19 | 20 | 30 | 33 | 88 |
 
 ## Release 资产
 
@@ -71,4 +81,4 @@ tig 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:03:26Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:15:29Z._

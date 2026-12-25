@@ -24,6 +24,16 @@ Total: **58,592** lines of code across **282** files in the top 5 languages.
 | CHeader | 2,501 | 1,346 | 674 | 43 |
 | Autoconf | 2,166 | 6 | 96 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.7 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/jonas/tig>
@@ -38,7 +48,7 @@ Total: **58,592** lines of code across **282** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,397 · **Forks**: 686 · **Open issues**: 927 · **Contributors**: 173
+- **Stars**: 13,397 · **Forks**: 685 · **Open issues**: 927 · **Contributors**: 173
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **58,592** lines of code across **282** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 2 | 5 | 1 | 1 | 6 |
-| last60d | 2026-10-25 | 0 | 5 | 6 | 1 | 3 | 9 |
-| 90d | 2026-09-25 | 0 | 8 | 9 | 1 | 4 | 13 |
-| last180d | 2026-06-27 | 0 | 14 | 12 | 4 | 12 | 25 |
-| 360d | 2025-12-29 | 1 | 15 | 15 | 13 | 22 | 46 |
-| last720d | 2025-01-03 | 4 | 19 | 20 | 30 | 33 | 88 |
+| 30d | 2026-11-25 | 0 | 2 | 5 | 1 | 1 | 6 |
+| last60d | 2026-10-26 | 0 | 3 | 6 | 1 | 3 | 9 |
+| 90d | 2026-09-26 | 0 | 8 | 9 | 1 | 4 | 13 |
+| last180d | 2026-06-28 | 0 | 14 | 12 | 4 | 12 | 25 |
+| 360d | 2025-12-30 | 1 | 15 | 15 | 13 | 22 | 46 |
+| last720d | 2025-01-04 | 4 | 19 | 20 | 30 | 33 | 88 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for tig lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:03:25Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:15:28Z._
