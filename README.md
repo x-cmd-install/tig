@@ -24,6 +24,16 @@ Total: **58,592** lines of code across **282** files in the top 5 languages.
 | CHeader | 2,501 | 1,346 | 674 | 43 |
 | Autoconf | 2,166 | 6 | 96 | 6 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.7 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/jonas/tig>
@@ -38,22 +48,22 @@ Total: **58,592** lines of code across **282** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 13,397 · **Forks**: 686 · **Open issues**: 927 · **Contributors**: 173
+- **Stars**: 13,397 · **Forks**: 687 · **Open issues**: 927 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 307 · **Open PRs**: 42 · **Closed issues**: 730 · **Open issues**: 197 · **Commits**: 2936
+- **Releases**: 34 · **Merged PRs**: 307 · **Open PRs**: 43 · **Closed issues**: 730 · **Open issues**: 197 · **Commits**: 2936
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 2 | 6 | 1 | 1 | 6 |
-| last60d | 2026-10-27 | 0 | 3 | 7 | 1 | 3 | 9 |
-| 90d | 2026-09-27 | 0 | 8 | 10 | 1 | 4 | 13 |
-| last180d | 2026-06-29 | 0 | 14 | 13 | 4 | 12 | 25 |
-| 360d | 2025-12-31 | 1 | 15 | 16 | 13 | 22 | 46 |
-| last720d | 2025-01-05 | 4 | 19 | 21 | 30 | 33 | 88 |
+| 30d | 2026-11-27 | 0 | 2 | 7 | 1 | 1 | 6 |
+| last60d | 2026-10-28 | 0 | 3 | 8 | 1 | 3 | 9 |
+| 90d | 2026-09-28 | 0 | 8 | 11 | 1 | 4 | 13 |
+| last180d | 2026-06-30 | 0 | 14 | 14 | 4 | 12 | 25 |
+| 360d | 2026-01-01 | 1 | 15 | 17 | 13 | 22 | 46 |
+| last720d | 2025-01-06 | 4 | 19 | 22 | 30 | 33 | 87 |
 
 ## Release assets
 
@@ -61,6 +71,25 @@ Total: **58,592** lines of code across **282** files in the top 5 languages.
 |-------|-----:|--------|
 | [tig-2.6.1.tar.gz](https://github.com/jonas/tig/releases/download/tig-2.6.1/tig-2.6.1.tar.gz) | 1.1 MiB | `native/unknown` |
 | [tig-2.6.1.tar.gz.sha256](https://github.com/jonas/tig/releases/download/tig-2.6.1/tig-2.6.1.tar.gz.sha256) | 83 B | `other` |
+
+## Distribution status
+
+Reported by **150** distros on [repology.org](https://repology.org/project/tig). **63** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.6.1` | ✅ latest |
+| Debian 14 | `2.6.1` | ✅ latest |
+| Debian 13 | `2.5.8` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.6.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.5.8` | ⚠️ outdated |
+| Arch | `2.6.1` | ✅ latest |
+| Homebrew | `2.6.1` | ✅ latest |
+| Fedora rawhide | `2.6.1` | ✅ latest |
+| Nix unstable | `2.6.1` | ✅ latest |
+| Void | `2.6.1` | ✅ latest |
+| Alpine edge | `2.6.1` | ✅ latest |
+| openSUSE Tumbleweed | `2.6.1` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +100,4 @@ Install metadata for tig lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:57:57Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:37:38Z._
