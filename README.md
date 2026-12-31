@@ -26,12 +26,12 @@ Total: **58,592** lines of code across **282** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.7 / 10**
+Overall score: **3.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,403 · **Forks**: 689 · **Open issues**: 928 · **Contributors**: 173
+- **Stars**: 13,405 · **Forks**: 692 · **Open issues**: 929 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 307 · **Open PRs**: 45 · **Closed issues**: 730 · **Open issues**: 198 · **Commits**: 2936
+- **Releases**: 34 · **Merged PRs**: 307 · **Open PRs**: 46 · **Closed issues**: 730 · **Open issues**: 199 · **Commits**: 2936
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 2 | 9 | 1 | 2 | 6 |
-| last60d | 2026-10-31 | 0 | 3 | 10 | 1 | 4 | 9 |
-| 90d | 2026-10-01 | 0 | 8 | 12 | 1 | 5 | 13 |
-| last180d | 2026-07-03 | 0 | 14 | 16 | 4 | 12 | 25 |
-| 360d | 2026-01-04 | 1 | 15 | 19 | 13 | 23 | 45 |
-| last720d | 2025-01-09 | 4 | 19 | 24 | 30 | 34 | 87 |
+| 30d | 2026-12-01 | 0 | 2 | 10 | 1 | 3 | 6 |
+| last60d | 2026-11-01 | 0 | 3 | 11 | 1 | 5 | 9 |
+| 90d | 2026-10-02 | 0 | 8 | 13 | 1 | 6 | 13 |
+| last180d | 2026-07-04 | 0 | 14 | 17 | 4 | 13 | 25 |
+| 360d | 2026-01-05 | 1 | 15 | 20 | 13 | 24 | 45 |
+| last720d | 2025-01-10 | 4 | 19 | 25 | 30 | 35 | 87 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for tig lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:21:23Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:33:30Z._
