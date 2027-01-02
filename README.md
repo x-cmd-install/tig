@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 13,404 · **Forks**: 692 · **Open issues**: 929 · **Contributors**: 173
+- **Stars**: 13,405 · **Forks**: 692 · **Open issues**: 929 · **Contributors**: 173
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 10 | 1 | 3 | 6 |
-| last60d | 2026-11-02 | 0 | 3 | 11 | 1 | 5 | 9 |
-| 90d | 2026-10-03 | 0 | 8 | 13 | 1 | 6 | 13 |
-| last180d | 2026-07-05 | 0 | 14 | 17 | 4 | 13 | 25 |
-| 360d | 2026-01-06 | 1 | 15 | 20 | 13 | 24 | 45 |
-| last720d | 2025-01-11 | 4 | 19 | 25 | 30 | 35 | 87 |
+| 30d | 2026-12-03 | 0 | 1 | 10 | 1 | 3 | 6 |
+| last60d | 2026-11-03 | 0 | 3 | 11 | 1 | 5 | 9 |
+| 90d | 2026-10-04 | 0 | 8 | 12 | 1 | 6 | 13 |
+| last180d | 2026-07-06 | 0 | 14 | 17 | 4 | 13 | 25 |
+| 360d | 2026-01-07 | 1 | 15 | 20 | 13 | 24 | 45 |
+| last720d | 2025-01-12 | 4 | 19 | 25 | 30 | 35 | 87 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for tig lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:58:24Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:22:11Z._
